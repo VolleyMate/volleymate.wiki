@@ -35,8 +35,8 @@ In the retrospective meeting, the team has a discussion about those results.
 | ---------  | ----------------- | -------------- | -------------| ------------- | ------------- | -------------| ------------ |
 | 01/03/2023 |                   |                |              |               |               |              |      -       |
 | 02/03/2023 |                   |  😃            |              |               |               |              |      -       |
-| 03/03/2023 |                   | -              |              |               |               |              |:neutral_face:|
-| 04/03/2023 |                   | -              |              |               |               |              |:neutral_face:|
+| 03/03/2023 |                   | -              |              |:fearful:      |               |              |:neutral_face:|
+| 04/03/2023 |                   | -              |              |:worried:      |               |              |:neutral_face:|
 | 05/03/2023 |                   |:neutral_face:  |              |               |               |              |:neutral_face:|
 | 06/03/2023 |                   | :neutral_face: |              |               |               |              |:smiley:      |
 | 07/03/2023 |                   |:smiley:        |              |               |               |              |:smiley:      |
