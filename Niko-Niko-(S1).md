@@ -51,7 +51,7 @@ In the retrospective meeting, the team has a discussion about those results.
 
 | Day        |  Mercedes |   Juan  |   Ángel  |   Paola  |  Ginés |   Roberto    |   Francisco  |  Jorge   |
 | ---------  | --------- | --------| ---------| ---------| -------| -------------| ------------ | -------- |
-| 01/03/2023 |           |         |          |          |        |              |              |          |
+| 01/03/2023 | :smiley:       |         |          |          |        |              |              |          |
 | 02/03/2023 |           |         |          |          |        |              |              |          |
 | 03/03/2023 |           |         |          |          |        |              |              |          |
 | 04/03/2023 |           |         |          |          |        |              |              |          |
