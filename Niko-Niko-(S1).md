@@ -52,16 +52,16 @@ In the retrospective meeting, the team has a discussion about those results.
 | Day        |    Mercedes    |   Juan  |   Ángel  |   Paola  |     Ginés    |   Roberto    |   Francisco  |  Jorge   |
 | ---------  | -------------- | --------| ---------| ---------| -------------| -------------| ------------ | -------- |
 | 01/03/2023 | -              |         |          | -        |       -      |              |              |          |
-| 02/03/2023 | :smiley:       |         | :smiley: | :smiley: | :smiley:     |              |              |          |
-| 03/03/2023 | -              |         |          | :smiley: |       -      |              |              |          |
-| 04/03/2023 | -              |         |          | -        |       -      |              |              |          |
+| 02/03/2023 | :smiley:       |         | :smiley: | :smiley: | :smiley:     |              |              |:smiley:  |
+| 03/03/2023 | -              |         |          | :smiley: |       -      |              |              |:smiley:  |
+| 04/03/2023 | -              |         |          | -        |       -      |              |              |:neutral_face:|
 | 05/03/2023 | :neutral_face: |         |          | :smiley: | :worried:    |              |              |          |
-| 06/03/2023 | :smiley:       |         | :smiley: | :smiley: | :fearful:    |              |              |          |
-| 07/03/2023 | :smiley:       |         | :smiley: | :smiley: |:neutral_face:|              |              |          |
-| 08/03/2023 | :smiley:       |         | :smiley: | :smiley: |       -      |              |              |          |
-| 09/03/2023 | :smiley:       |         | :smiley: | -        | :smiley:     |              |              |          |
+| 06/03/2023 | :smiley:       |         | :smiley: | :smiley: | :fearful:    |              |              |:smiley:  |
+| 07/03/2023 | :smiley:       |         | :smiley: | :smiley: |:neutral_face:|              |              |:fearful: |
+| 08/03/2023 | :smiley:       |         | :smiley: | :smiley: |       -      |              |              |:fearful: |
+| 09/03/2023 | :smiley:       |         | :smiley: | -        | :smiley:     |              |              |:smiley:  |
 | 10/03/2023 | -              |         |          | -        |       -      |              |              |          |
-| 11/03/2023 | :smiley:       |         | :smiley: | -        |   :smiley:   |              |              |          |
+| 11/03/2023 | :smiley:       |         | :smiley: | -        |   :smiley:   |              |              |:smiley:  |
 | 12/03/2023 | :smiley:       |         |:smiley:  | :smiley: |       -      |              |              |          |
 | 13/03/2023 |                |         |          | :smiley: |       -      |              |              |          |
 | 14/03/2023 |                |         |          | :smiley: |       -      |              |              |          |
