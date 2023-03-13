@@ -63,5 +63,5 @@ In the retrospective meeting, the team has a discussion about those results.
 | 10/03/2023 | -              |         |          | -        |       -      |              |              |   -       |
 | 11/03/2023 | :smiley:       |         | :smiley: | -        |   :smiley:   |              |              |:smiley:  |
 | 12/03/2023 | :smiley:       |         |:smiley:  | :smiley: |       -      |              |              |   -       |
-| 13/03/2023 |                |         |          | :smiley: |       -      |              |              |     -     |
-| 14/03/2023 |                |         |          | :smiley: |       -      |              |              |    -      |
+| 13/03/2023 |                |         |          | :smiley: |       -      |              |              |:neutral_face:|
+| 14/03/2023 |                |         |          | :smiley: |       -      |              |              |          |
