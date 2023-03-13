@@ -34,19 +34,19 @@ In the retrospective meeting, the team has a discussion about those results.
 | Day        |  Francisco Javier |     Ángela     |   Carlos     |   Alejandro   |  José Ignacio |   Ana Lucía  |    Manuel    |
 | ---------  | ----------------- | -------------- | -------------| ------------- | ------------- | -------------| ------------ |
 | 01/03/2023 |                   |                |:smiley:      |               |               |              |      -       |
-| 02/03/2023 |                   |  😃            |              |               |               |              |      -       |
+| 02/03/2023 |                   |:smiley:        |-             |               |               |              |      -       |
 | 03/03/2023 |                   | -              |:neutral_face:|:fearful:      |               |              |:neutral_face:|
 | 04/03/2023 |                   | -              | :smiley:     |:worried:      |               |              |:neutral_face:|
-| 05/03/2023 |                   |:neutral_face:  |              |:smiley:       |               |              |:neutral_face:|
-| 06/03/2023 |                   | :neutral_face: |              |               |               |              |:smiley:      |
+| 05/03/2023 |                   |:neutral_face:  |-             |:smiley:       |               |              |:neutral_face:|
+| 06/03/2023 |                   | :neutral_face: |-             |               |               |              |:smiley:      |
 | 07/03/2023 |                   |:smiley:        |:smiley:      |:smiley:       |               |              |:smiley:      |
 | 08/03/2023 |                   |:smiley:        |:smiley:      |               |               |              |:smiley:      |
 | 09/03/2023 |                   | :neutral_face: |:smiley:      |:neutral_face: |               |              |      -       |
-| 10/03/2023 |                   | -              |              |:smiley:       |               |              |      -       |
-| 11/03/2023 |                   |:neutral_face:  |              |:smiley:       |               |              |      -       |
+| 10/03/2023 |                   | -              |-             |:smiley:       |               |              |      -       |
+| 11/03/2023 |                   |:neutral_face:  |-             |:smiley:       |               |              |      -       |
 | 12/03/2023 |                   |:neutral_face:  |:smiley:      |:smiley:       |               |              |:neutral_face:|
 | 13/03/2023 |                   |                |:neutral_face:|               |               |              |              |
-| 14/03/2023 |                   |                |              |               |               |              |              |
+| 14/03/2023 |                   |                |-             |               |               |              |              |
 
 
 | Day        |    Mercedes    |   Juan  |   Ángel  |   Paola  |     Ginés    |   Roberto    |   Francisco  |  Jorge   |
