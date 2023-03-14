@@ -33,35 +33,35 @@ In the retrospective meeting, the team has a discussion about those results.
 
 | Day        |  Francisco Javier |     Ángela     |   Carlos     |   Alejandro   |  José Ignacio |   Ana Lucía  |    Manuel    |
 | ---------  | ----------------- | -------------- | -------------| ------------- | ------------- | -------------| ------------ |
-| 01/03/2023 |          -         |                |:smiley:      |               |       -       |              |      -       |
+| 01/03/2023 |          -        |                |:smiley:      |               |       -       |              |      -       |
 | 02/03/2023 |      :smiley:     |:smiley:        |-             |               |       -       |              |      -       |
-| 03/03/2023 |          -         | -              |:neutral_face:|:fearful:      |   :worried:   |              |:neutral_face:|
+| 03/03/2023 |          -        | -              |:neutral_face:|:fearful:      |   :worried:   |              |:neutral_face:|
 | 04/03/2023 |  :neutral_face:   | -              | :smiley:     |:worried:      |:neutral_face: |              |:neutral_face:|
 | 05/03/2023 |      :smiley:     |:neutral_face:  |-             |:smiley:       |:neutral_face: |              |:neutral_face:|
-| 06/03/2023 |          -         | :neutral_face: |-             |               |:smiley:       |              |:smiley:      |
-| 07/03/2023 |          -         |:smiley:        |:smiley:      |:smiley:       |:smiley:       |              |:smiley:      |
+| 06/03/2023 |          -        | :neutral_face: |-             |               |:smiley:       |              |:smiley:      |
+| 07/03/2023 |          -        |:smiley:        |:smiley:      |:smiley:       |:smiley:       |              |:smiley:      |
 | 08/03/2023 |  :neutral_face:   |:smiley:        |:smiley:      |               |:smiley:       |              |:smiley:      |
 | 09/03/2023 |  :neutral_face:   | :neutral_face: |:smiley:      |:neutral_face: |:neutral_face: |              |      -       |
 | 10/03/2023 |    :smiley:       | -              |-             |:smiley:       |:neutral_face: |              |      -       |
-| 11/03/2023 |        -           |:neutral_face:  |-             |:smiley:       |        -       |              |      -       |
-| 12/03/2023 |  :neutral_face:   |:neutral_face:  |:smiley:      |:smiley:       |       -        |              |:neutral_face:|
-| 13/03/2023 |         -          |                |:neutral_face:|               |               |              |              |
+| 11/03/2023 |        -          |:neutral_face:  |-             |:smiley:       |        -      |              |      -       |
+| 12/03/2023 |  :neutral_face:   |:neutral_face:  |:smiley:      |:smiley:       |       -       |              |:neutral_face:|
+| 13/03/2023 |         -         |                |:neutral_face:|               |               |              |              |
 | 14/03/2023 |     :smiley:      |                |-             |               |               |              |              |
 
 
-| Day        |    Mercedes    |   Juan      |   Ángel  |   Paola  |     Ginés    |   Roberto    |   Francisco  |  Jorge   |
-| ---------  | -------------- | --------    | ---------| ---------| -------------| -------------| ------------ | -------- |
-| 01/03/2023 | -              |             |          | -        |       -      |              |              |    -      |
-| 02/03/2023 | :smiley:       |             | :smiley: | :smiley: | :smiley:     |              |              |:smiley:  |
-| 03/03/2023 | -              |:smiley:     |          | :smiley: |       -      |              |              |:smiley:  |
-| 04/03/2023 | -              |             |          | -        |       -      |              |              |:neutral_face:|
-| 05/03/2023 | :neutral_face: |             |          | :smiley: | :worried:    |              |              |    -      |
-| 06/03/2023 | :smiley:       |:smiley:     | :smiley: | :smiley: | :fearful:    |              |              |:smiley:  |
-| 07/03/2023 | :smiley:       |:smiley:     | :smiley: | :smiley: |:neutral_face:|              |              |:fearful: |
-| 08/03/2023 | :smiley:       |:neutral_face:| :smiley: | :smiley: |       -      |              |              |:fearful: |
-| 09/03/2023 | :smiley:       |             | :smiley: | -        | :smiley:     |              |              |:smiley:  |
-| 10/03/2023 | -              | :smiley:    |          | -        |       -      |              |              |   -       |
-| 11/03/2023 | :smiley:       |             | :smiley: | -        |   :smiley:   |              |              |:smiley:  |
-| 12/03/2023 | :smiley:       |             |:smiley:  | :smiley: |       -      |              |              |   -       |
-| 13/03/2023 |                |:neutral_face:|          | :smiley: |       -      |              |              |:neutral_face:|
-| 14/03/2023 |                |             |          | :smiley: |       -      |              |              |          |
+| Day        |    Mercedes    |   Juan        |   Ángel  |   Paola  |     Ginés    |   Roberto    |   Francisco  |  Jorge       |
+| ---------  | -------------- | --------      | ---------| ---------| -------------| -------------| ------------ | --------     |
+| 01/03/2023 | -              |   -           |   -      | -        |       -      |              |              |    -         |
+| 02/03/2023 | :smiley:       |   -           | :smiley: | :smiley: | :smiley:     |              |              |:smiley:      |
+| 03/03/2023 | -              |:smiley:       |   -      | :smiley: |       -      |              |              |:smiley:      |
+| 04/03/2023 | -              |   -           |   -      | -        |       -      |              |              |:neutral_face:|
+| 05/03/2023 | :neutral_face: |   -           |   -      | :smiley: | :worried:    |              |              |    -         |
+| 06/03/2023 | :smiley:       |:smiley:       | :smiley: | :smiley: | :fearful:    |              |              |:smiley:      |
+| 07/03/2023 | :smiley:       |:smiley:       | :smiley: | :smiley: |:neutral_face:|              |              |:fearful:     |
+| 08/03/2023 | :smiley:       |:neutral_face: | :smiley: | :smiley: |       -      |              |              |:fearful:     |
+| 09/03/2023 | :smiley:       |   -           | :smiley: | -        | :smiley:     |              |              |:smiley:      |
+| 10/03/2023 | -              | :smiley:      |  -       | -        |       -      |              |              |   -          |
+| 11/03/2023 | :smiley:       |   -           | :smiley: | -        |   :smiley:   |              |              |:smiley:      |
+| 12/03/2023 | :smiley:       |   -           | :smiley: | :smiley: |       -      |              |              |   -          |
+| 13/03/2023 | -              |:neutral_face: |  -       | :smiley: |       -      |              |              |:neutral_face:|
+| 14/03/2023 | :neutral_face: |   -           |  -       | :smiley: |       -      |              |              |              |
