@@ -46,7 +46,7 @@ In the retrospective meeting, the team has a discussion about those results.
 | 11/03/2023 |        -          |:neutral_face:  |-             |:smiley:       |        -      |       😃        |      -       |
 | 12/03/2023 |  :neutral_face:   |:neutral_face:  |:smiley:      |:smiley:       |       -       |          😃     |:neutral_face:|
 | 13/03/2023 |         -         |     -          |:neutral_face:|:smiley:       |               |             😐  |   :worried:  |
-| 14/03/2023 |     :smiley:      |  :smiley:      |-             |:neutral_face: |               |         😟      |   :smiley:   |
+| 14/03/2023 |     :smiley:      |  :smiley:      |:worried:     |:neutral_face: |               |         😟      |   :smiley:   |
 
 
 | Day        |    Mercedes    |   Juan        |   Ángel  |   Paola  |     Ginés    |   Roberto    |   Francisco  |  Jorge       |
